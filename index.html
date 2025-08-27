@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Undangan Iqbal & Intan</title>
+  <link rel="stylesheet" href="style.css">
+<style>
+
+  </style>
+</head>
+<body>
+<!-- home -->
+  <section class="d-flex-center">
+    <div class="cover">
+      <div>
+        <div class="fhead"> 
+          <div>I</div>
+          <div style="margin-top: -0.5em; margin-left: 0.5em;">I</div>
+        </div>
+      </div>
+      <div><img src="./assets/breaker-up.png" alt="" srcset=""></div>
+      <div>
+        The Wedding of
+      </div>
+      <div>
+        Intan & Iqbal
+      </div>
+      <div >
+        Kepada Yth.
+Bapak/Ibu/Saudara/i
+      </div>
+      <div id="namaUndangan"></div>
+      <div>
+        <button> buka undangan</button>
+      </div>
+    </div>
+  </section>
+    <section id="home">
+    <h1>Iqbal & Intan</h1>
+    <h2>Senin, 22 Desember 2025</h2>
+    <h3>Hari Pernikahan</h3>
+    <div class="counting-time">
+      <div class="card-waktu" id="countdown-day">00</div>
+      <div class="card-waktu" id="countdown-hour">00</div>
+      <div class="card-waktu" id="countdown-minute">00</div>
+      <div class="card-waktu" id="countdown-second">00</div>
+
+    </div>
+    <p>Kami mengundang Anda untuk hadir dan memberikan doa restu.</p>
+  </section>
+
+  <!-- foto -->
+  <section id="galery">
+    <h2>Foto Kami</h2>
+    <img src="https://via.placeholder.com/300x200?text=Foto+Iqbal+%26+Intan" alt="Foto pasangan" style="max-width: 90%; border-radius: 12px;">
+  </section>
+
+  <!--acara   -->
+  <section id="event">
+    <div class="event-label">
+      Hari Pernikahan
+    </div>
+    <div class="card-event">
+    
+    </div>
+  </section>
+
+  <!-- Section Transfer -->
+
+  <!-- Section Wishlist -->
+  <section id="kehadiran">
+    <h2>Konfirmasi</h2>
+    <form id="hadirForm">
+      <div >
+
+      </div>
+      <input type="text" id="nama" placeholder="Nama Anda" required>
+      <select name="cHadir" id="cHadir" >
+        <option value="">Konfirmasi Kehadiran</option>
+        <option value="hadir">Bersedia Hadir</option>
+        <option value="tidak_hadir">Belum Bersedia Hadir</option>
+      </select>
+      <input type="number" id="jumTamu" placeholder="Jumlah Tamu yang akan hadir">
+      <button type="submit">Kirim</button>
+    </form>
+
+    <h2>Hadir</h2>
+    <div id="rsvpList"></div>
+  </section>
+  <!-- Section Wishlist -->
+  <section id="wishlist">
+    <h2>Kirim Ucapan</h2>
+    <form id="wishForm">
+      <input type="text" id="nama" placeholder="Nama Anda" required>
+      <textarea id="ucapan" placeholder="Ucapan & doa..." required></textarea>
+      <button type="submit">Kirim</button>
+    </form>
+
+    <h2>Ucapan Tamu</h2>
+    <div id="wishList"></div>
+  </section>
+
+   <div class="navbar">
+    <a href="#home">Cover</a>
+    <a href="#transfer">Couple</a>
+    <a href="#event">Event</a>
+    <a href="#galery">Galery</a>
+    <a href="#wishlist">Wishes</a>
+  </div>
+  <div class="music-control" id="musicBtn">
+    <img src="https://img.icons8.com/ios-filled/50/ffffff/musical-notes.png" alt="Music">
+  </div>
+  <audio id="bgMusic" loop autoplay>
+    <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mpeg">
+  </audio>
+
+  <script></script>
+  <script src="./js/music.js"></script>
+  <script src="./js/countdown.js"></script>
+  <script src="./js/spreadsheet.js"></script>
+  <script src="./js/namaTamu.js"></script>
+</body>
+</html>

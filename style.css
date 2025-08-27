@@ -1,0 +1,76 @@
+    @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat&display=swap');    
+    
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f9f9f9; }
+    h1, h2, h3 { text-align: center; }
+    section { padding: 60px 20px; }
+     form { margin: 20px auto; max-width: 300px; }
+    input, textarea { width: 100%; margin: 5px 0; padding: 8px; border-radius: 6px; border: 1px solid #ccc; }
+    .d-flex{
+        display: flex;
+        
+    }
+    .d-flex-center{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .cover{
+        border-style: double;
+        text-align: center;
+        border-color: #8D8780;
+        border-radius: 300px 300px 20px 20px;
+        border: solid 2px;
+        .fhead{
+        font-family: 'Great Vibes', cursive;
+        font-size:6.5em;
+        color: yellow;
+        
+    }  
+    } 
+    /* Card */
+    .card-container { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+    .card {
+      background: #fff; border-radius: 12px; padding: 15px; width: 250px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1); text-align: center;
+    }
+    .wish ,.rsvp {
+      background: #fff; margin: 10px auto; padding: 10px;
+      border-radius: 8px; max-width: 400px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    }
+
+    /* Bottom Navbar */
+    .navbar {
+      position: fixed; bottom: 0; left: 0; right: 0;
+      display: flex; justify-content: space-around;
+      padding: 10px 0; z-index: 1000;
+      background-color: transparent;
+      background-image: linear-gradient(180deg, #a6b8bd 0%, #88a0a6 100%);
+    }
+    .navbar a {
+      text-decoration: none; color: #d6336c;
+      font-weight: bold; font-size: 14px;
+    }
+    /*hitung Mundur  */
+    .counting-time{
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        .card-waktu {
+            background-color: #C0CDCF;
+            border-style: solid;
+            border-radius: 5px 5px 5px 5px;
+            padding: 10px 10px 10px 10px;
+        }
+    }
+    /* Music Icon */
+    .music-control {
+      position: fixed; bottom: 70px; right: 20px;
+      width: 50px; height: 50px; border-radius: 50%;
+      background: #d6336c; display: flex; justify-content: center; align-items: center;
+      cursor: pointer; z-index: 1001; animation: spin 4s linear infinite;
+    }
+    .music-control.paused { animation-play-state: paused; background: #999; }
+    .music-control img { width: 30px; filter: invert(1); }
+    @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
